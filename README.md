@@ -10,4 +10,4 @@ Página de links para a bio do Instagram. HTML puro, sem instalação nem build:
 
 ## Imagens
 
-Ficam em `imagens/`. Para trocar, substitua o arquivo mantendo o nome: `foto.webp`, `curso.webp`, `agencia.webp` e `video.webp`.
+Ficam em `imagens/`. Para trocar, substitua o arquivo mantendo o nome: `foto.webp`, `curso.webp`, `agencia.webp`, `castelo.webp` (ícone do topo) e `video.webp`.

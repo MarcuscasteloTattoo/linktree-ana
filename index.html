@@ -40,8 +40,10 @@ b{font-weight:600}
 h1{font-size:32px;line-height:1.15;font-weight:700}
 .perfil>p{color:#d8d0dd;font-weight:300;font-size:17px;margin-top:4px}
 .redes{display:flex;justify-content:center;gap:10px;margin-top:16px}
-.redes a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#1b1720;border:1px solid #3d3545;font-size:19px}
-.redes a:hover{border-color:var(--cor)}
+.redes a{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;overflow:hidden;color:#fff;font-size:24px;box-shadow:0 4px 14px #0007}
+.redes a:hover{transform:translateY(-2px)}
+.redes .ig{background:radial-gradient(circle at 30% 107%,#fdf497 0 5%,#fd5949 45%,#d6249f 60%,#285aeb 92%);font-size:27px}
+.redes .yt{background:#f00}
 .perfil .prova{margin:24px 0 22px;font-size:15px;color:var(--suave)}
 .prova strong{display:block;color:var(--cor);font-size:42px;line-height:1.1;font-weight:800}
 </style>
@@ -50,9 +52,9 @@ h1{font-size:32px;line-height:1.15;font-weight:700}
   <h1>Ana Grazzi</h1>
   <p>Marketing para tatuadores</p>
   <nav class="redes" aria-label="Redes sociais">
-    <a href="https://www.instagram.com/annagrazzii" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-    <a href="https://www.youtube.com/@TatuadordeElite" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-    <a href="https://casteloads.com.br/" aria-label="Site da agência"><i class="fa-solid fa-globe"></i></a>
+    <a class="ig" href="https://www.instagram.com/annagrazzii" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a class="yt" href="https://www.youtube.com/@TatuadordeElite" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+    <a href="https://casteloads.com.br/" aria-label="Site da Castelo Ads"><img src="imagens/castelo.webp" alt="" width="50" height="50"></a>
   </nav>
   <p class="prova"><strong>+250</strong>artistas atendidos no Brasil, Europa e EUA</p>
 </header>
